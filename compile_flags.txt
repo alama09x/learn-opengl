@@ -1,0 +1,8 @@
+-std=c++20
+-O3
+-Wall
+-Wextra
+-Ilib/glm/glm
+-Ilib/glad/include
+-Ilib/glfw/include
+
